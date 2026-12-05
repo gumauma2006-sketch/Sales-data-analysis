@@ -40,5 +40,4 @@ This project focuses on analyzing sales data using spreadsheets, formulas, and c
 - Sales Analysis Chart.pdf
 
  # Conclusion
-insights 
 This project helped develop practical skills in spreadsheet analysis, formulas, data visualization, and understanding business insights.
